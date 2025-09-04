@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Userforms"
+		},
+		{
+			"path": "../../../PythonApps"
+		},
+		{
+			"path": "D:/Grid Files"
+		}
+	],
+	"settings": {
+		"powershell.cwd": "Excel Sheets"
+	}
+}
